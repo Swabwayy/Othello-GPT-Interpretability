@@ -127,3 +127,25 @@ The Othello helper files (`othello_utils.py`, `othello_engine_utils.py`) were so
 ## Scope and limitations
 
 This is a **single-square study**, not a full reconstruction of Othello-GPT's internal computational circuits. A linear probe can recover a feature without showing that the transformer actually uses that exact feature for next-move prediction. Likewise, a successful intervention can affect correlated features. The experiments measure downstream probe responses and changes in output probabilities; they do not evaluate move legality against a specifically constructed **counterfactual board** in which C2 has been changed. Results are descriptive and were obtained with fixed seeds and the stated data-selection procedure.
+
+
+## Acknowledgments and Third-Party Code
+
+This project builds on the Othello-GPT interpretability
+research of Li et al. (2023) and Nanda et al. (2023).
+
+The Othello simulator utilities (`othello_utils.py` and
+`othello_engine_utils.py`) were obtained from:
+
+Adam Karvonen:
+https://github.com/adamkarvonen/chess_llm_interpretability
+
+The Othello engine implementation originates from
+Kenneth Li and collaborators:
+https://github.com/likenneth/othello_world
+
+These utilities are used for legal-move generation,
+board-state tracking, and experimental evaluation.
+
+The probing, intervention, and visualization scripts
+implement the experiments described in this repository.
