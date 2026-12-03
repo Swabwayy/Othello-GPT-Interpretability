@@ -1,0 +1,10 @@
+# Direct dependencies for the probing, intervention, and plotting scripts.
+# Intentionally unpinned: export tested versions for a reproducibility lockfile.
+torch
+transformer-lens
+numpy
+scikit-learn
+datasets
+tqdm
+matplotlib
+pandas
