@@ -31,7 +31,7 @@ TOTAL_GAMES = 1000
 GAME_LENGTH = 59              # Within Othello-GPT's 59-token context
 BATCH_SIZE = 64
 EVAL_POSITIONS = range(5, 51) # Inclusive token indices 5..50
-TARGET_ROW, TARGET_COL = 2, 1 # Chess-style B3 = column B, row 3 (zero-based [2,1])
+TARGET_ROW, TARGET_COL = 2, 1 # C2 under simulator convention
 PROBE_C = 10.0
 PROBE_MAX_ITER = 2000
 TEST_FRACTION = 0.20

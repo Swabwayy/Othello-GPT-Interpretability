@@ -62,7 +62,7 @@ OUTPUT_DIR = SCRIPT_DIR / "othello_b3_results"
 HOOK5 = f"blocks.{INTERVENTION_LAYER}.hook_resid_post"
 HOOK6 = f"blocks.{DOWNSTREAM_LAYER}.hook_resid_post"
 PROBE_HOOKS = {l: f"blocks.{l}.hook_resid_post" for l in PROBE_LAYERS}
-TARGET_R, TARGET_C = 2, 1   # B3: 0-indexed row 2, column 1
+TARGET_R, TARGET_C = 2, 1   # C2 under simulator convention
 
 
 def board_label(board_value):
