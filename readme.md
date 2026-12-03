@@ -132,7 +132,7 @@ This is a **single-square study**, not a full reconstruction of Othello-GPT's in
 ## Acknowledgments and Third-Party Code
 
 This project builds on the Othello-GPT interpretability
-research of Li et al. (2023) and Nanda et al. (2023).
+research of Li et al. (2023) and Nanda et al. (2023). The original copyright and license notices for the redistributed simulator utilities are preserved in third_party_licenses/.
 
 The Othello simulator utilities (`othello_utils.py` and
 `othello_engine_utils.py`) were obtained from:
